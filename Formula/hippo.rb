@@ -1,22 +1,22 @@
 class Hippo < Formula
   desc "Hippocampus in your terminal: search, import and browse your documents"
   homepage "https://www.thalius.ai/developers"
-  version "0.1.1"
+  version "0.1.2"
   license "MIT"
 
   on_macos do
-    url "https://github.com/thalius-ai/hippo-cli/releases/download/v0.1.1/hippo-0.1.1-macos-universal.tar.gz"
-    sha256 "c373dd773c6198b9fcd119bb774c47fb5ee5bb6024f517641970c594bfd08928"
+    url "https://github.com/thalius-ai/hippo-cli/releases/download/v0.1.2/hippo-0.1.2-macos-universal.tar.gz"
+    sha256 "536a20e47df7f71145775384d82b1fecff87531719a8f4bb368c5606e203cd41"
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/thalius-ai/hippo-cli/releases/download/v0.1.1/hippo-0.1.1-linux-arm64.tar.gz"
-      sha256 "db0a6b8d4973d5130f2300ee67868f6769d34ffea8d8c3ddc9192301a5b50a46"
+      url "https://github.com/thalius-ai/hippo-cli/releases/download/v0.1.2/hippo-0.1.2-linux-arm64.tar.gz"
+      sha256 "91a254d532799bae5eb244ea40348412f87382698eb1dacd5f6a2864e3c38e18"
     end
     on_intel do
-      url "https://github.com/thalius-ai/hippo-cli/releases/download/v0.1.1/hippo-0.1.1-linux-x64.tar.gz"
-      sha256 "6ec5d61a4ba924943794d97eae67f05a8694a438be1d0dd22d4d2afd5cee401e"
+      url "https://github.com/thalius-ai/hippo-cli/releases/download/v0.1.2/hippo-0.1.2-linux-x64.tar.gz"
+      sha256 "3a08e3817d741675fbef836af3923a6a6bdfa69f2883e0639d80cb36ae2b8bbe"
     end
   end
 
